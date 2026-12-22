@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: discord-appender-demo
+logging:
+  discord:
+    webhook-url: ${DISCORD_WEBHOOK_URL:}
